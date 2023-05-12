@@ -1,2 +1,2 @@
-Custom [Lombok Builder](https://projectlombok.org/features/Builder) method for setting [BigDecimal](https://docs.oracle.com/en/java/javase/19/docs/api/java.base/java/math/BigDecimal.html) value to 2 decimal digit scale by rounding half way up.
+Custom [Lombok Builder](https://projectlombok.org/features/Builder) method for setting [BigDecimal](https://docs.oracle.com/en/java/javase/19/docs/api/java.base/java/math/BigDecimal.html) value on 2 decimal digit scale by rounding half way up.
 [TODO]
