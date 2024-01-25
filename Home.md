@@ -5,5 +5,5 @@ The wiki contains explanation notes of features that did require some exploratio
 The following is the list of noteworthy features
 * [Custom JSON Serialization with GraalVM support](https://github.com/gpottepalem/boot-graalvm/wiki/Custom-JSON-Serialization-with-GraalVM-support)
 * [Lombok](https://github.com/gpottepalem/boot-graalvm/wiki/Lombok)
-* [Assertj Gotches](https://github.com/gpottepalem/boot-graalvm/wiki/Assertj-Gotchas)
+* [Assertj Notes](https://github.com/gpottepalem/boot-graalvm/wiki/Assertj-Notes)
 
