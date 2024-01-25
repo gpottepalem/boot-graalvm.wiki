@@ -97,9 +97,8 @@ public class Person extends BeseAuditEntity {
 }
 
 ```
-In addition to the above `@Enumeratiod`, you need to set the sql script
+In addition to the above `@Enumerated(EnumType.STRING)` for it to work, you also need to set the implicit cast to varchar. Otherwise PostgreSQL expects explicit cast for the field and queries wont work.
 ```
-CREATE TYPE gender_type AS ENUM('MALE', 'FEMALE');
-
-CREATE CAST (varchar AS gender_type) WITH INOUT AS IMPLICIT;
+CREATE TYPE gender_type AS ENUM('MALE', 'FEMALE'); -- create enum type
+CREATE CAST (varchar AS gender_type) WITH INOUT AS IMPLICIT; -- create implicit cast to varchar
 ```
